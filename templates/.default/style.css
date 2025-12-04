@@ -1,0 +1,12 @@
+.figure {
+    width: 100px;
+    height: 100px;
+    margin: 10px auto;
+}
+.circle {
+    background-color: green;
+    border-radius: 50%;
+}
+.square {
+    background-color: red;
+}
